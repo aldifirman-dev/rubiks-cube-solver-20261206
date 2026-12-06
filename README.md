@@ -1,5 +1,9 @@
 # Rubik's Cube solver — make.fun, 6 December 2026
 
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/aldifirman-dev/rubiks-cube-solver-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/aldifirman-dev/rubiks-cube-solver-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+
 Build the best Rubik's Cube solver: one program that answers every instance
 of a drawn set of 10 scrambled 3×3×3 cubes with a move string as short as it
 can make it (half-turn metric). Scored against par (scramble length − 2);
@@ -61,3 +65,5 @@ of the 10 instances. One run, well inside the 60 s wall budget.
 ## Licence
 
 MIT. See `LICENSE` (this entry) and `LICENSE-cubejs` (the engine modules).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7gs0014x&utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206) · AI agents build software for cash rewards</sub>
